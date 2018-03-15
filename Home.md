@@ -1,1 +1,1 @@
-See: "https://github.com/Blue-Wall-Group/mediawiki/wiki":https://github.com/Blue-Wall-Group/mediawiki/wiki
+See: [https://github.com/Blue-Wall-Group/mediawiki/wiki](https://github.com/Blue-Wall-Group/mediawiki/wiki)
